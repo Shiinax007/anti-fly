@@ -1,7 +1,7 @@
 getgenv().AntiFlyActive = not getgenv().AntiFlyActive
 
 if getgenv().AntiFlyActive then
-    print("🛡️ Anti-Fly ACTIVADO")
+    print("Anti Fly เปิด")
 
     local player = game.Players.LocalPlayer
     local runService = game:GetService("RunService")
@@ -29,7 +29,7 @@ if getgenv().AntiFlyActive then
     end)
 
 else
-    print("🛑 Anti-Fly DESACTIVADO")
+    print("Anti Fly ปิด")
     if getgenv().AntiFlyConnection then
         getgenv().AntiFlyConnection:Disconnect()
         getgenv().AntiFlyConnection = nil
